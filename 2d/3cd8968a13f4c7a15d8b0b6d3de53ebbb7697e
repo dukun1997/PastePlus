@@ -1,0 +1,30 @@
+Sources/PastePlus/AppState.swift
+  h_a617e16a375e6a 423,425-433,439-443
+Sources/PastePlus/DatabasePersistenceCoordinator.swift
+  h_a617e16a375e6a 318,322,326-334
+Sources/PastePlus/SettingsPanelView+HistoryStorage.swift
+  h_a617e16a375e6a 44-54,232-239
+Sources/PastePlus/SettingsSearchCatalog.swift
+  h_a617e16a375e6a 274-282
+Sources/PastePlusCore/DomainModels.swift
+  h_a617e16a375e6a 597-598,824,935
+Sources/PastePlusCore/PersistentModels.swift
+  h_a617e16a375e6a 215-216,313,417,605,727
+Sources/PastePlusCore/SQLiteDatabaseStore.swift
+  h_a617e16a375e6a 505-508,511-528
+Sources/PastePlusCoreBehaviorTests/main.swift
+  h_a617e16a375e6a 54,1144-1190
+docs/user-guide/11-settings.md
+  h_a617e16a375e6a 57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2d3cd8968a13f4c7a15d8b0b6d3de53ebbb7697e",
+  "prompts": {},
+  "humans": {
+    "h_a617e16a375e6a": {
+      "author": "dukun <1577057970@qq.com>"
+    }
+  }
+}
