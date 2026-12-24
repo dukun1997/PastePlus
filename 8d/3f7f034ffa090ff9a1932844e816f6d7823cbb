@@ -1,0 +1,26 @@
+Sources/PastePlus/AppDelegate.swift
+  h_a617e16a375e6a 87,185-187,468-487
+Sources/PastePlus/SettingsPanelView+General.swift
+  h_a617e16a375e6a 59-72,384-391
+Sources/PastePlus/SettingsSearchCatalog.swift
+  h_a617e16a375e6a 65-73
+Sources/PastePlusCore/DomainModels.swift
+  h_a617e16a375e6a 495-496,770,846,976-977,1033
+Sources/PastePlusCore/PersistentModels.swift
+  h_a617e16a375e6a 141-142,258,336,443,670
+Sources/PastePlusCoreBehaviorTests/main.swift
+  h_a617e16a375e6a 53,1085-1104
+docs/user-guide/11-settings.md
+  h_a617e16a375e6a 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8d3f7f034ffa090ff9a1932844e816f6d7823cbb",
+  "prompts": {},
+  "humans": {
+    "h_a617e16a375e6a": {
+      "author": "dukun <1577057970@qq.com>"
+    }
+  }
+}
